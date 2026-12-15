@@ -71,9 +71,13 @@ p{margin:10px 0 0}
 .wk p{margin:0;font-size:15px;color:var(--soft)}
 .rec{background:var(--g);color:var(--blk);padding:16px 20px;margin-top:clamp(24px,3vw,36px)}
 .rec p{margin:4px 0 0;font-weight:700;font-size:clamp(16px,1.7vw,19px)}
+.src{list-style:none;padding:0;margin:14px 0 0;border-top:1.5px solid var(--ink)}
+.src li{display:grid;grid-template-columns:12em minmax(0,1fr);gap:4px 14px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.src .mono{color:var(--soft);padding-top:1px}
+.src a{display:block;color:inherit;overflow-wrap:anywhere}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding:18px 0 32px;color:var(--soft);font-size:13px}
 @media screen and (max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.pilot{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media screen and (max-width:560px){.shift{grid-template-columns:minmax(0,1fr)}.pilot{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:560px){.src li{grid-template-columns:minmax(0,1fr)}.shift{grid-template-columns:minmax(0,1fr)}.pilot{grid-template-columns:minmax(0,1fr)}}
 @media print{:root{color-scheme:light}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}section{break-inside:avoid}}
 </style>
 </head>
@@ -185,9 +189,19 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;pa
   </div>
 </section>
 
+<section>
+  <h2>Sources</h2>
+  <ol class="src">
+    <li><span class="mono">Research paper</span><div>Li, X., et al. "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks." NeurIPS 2026.<a href="https://arxiv.org/abs/2602.12670">arxiv.org/abs/2602.12670</a></div></li>
+    <li><span class="mono">Research paper</span><div>Li, Xiaoxiao. "When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail." Technical report, arXiv, January 2026.<a href="https://arxiv.org/abs/2601.04748">arxiv.org/abs/2601.04748</a></div></li>
+    <li><span class="mono">Article</span><div>Lee Chong Ming. "Anthropic researchers say the industry should stop building tons of AI agents." Business Insider, via AOL, December 2025.<a href="https://www.aol.com/articles/anthropic-researchers-industry-stop-building-072858045.html">aol.com/articles/anthropic-researchers-industry-stop-building-072858045.html</a></div></li>
+    <li><span class="mono">Engineering post</span><div>"Equipping agents for the real world with Agent Skills." Anthropic.<a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills</a></div></li>
+    <li><span class="mono">Talk</span><div>Zhang, B., and Murag, M. "Don't Build Agents, Build Skills Instead." AI Engineer Code Summit, 2025.<a href="https://www.ai.engineer/talks/CEvIs9y1uog-agent-skills">ai.engineer/talks/CEvIs9y1uog-agent-skills</a></div></li>
+  </ol>
+</section>
+
 <footer>
   <span>Regina Flores Mir · AI Coaching · reginafloresmir.ai</span>
-  <span>Further reading: <a style="color:inherit" href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">Anthropic on Agent Skills</a> · <a style="color:inherit" href="https://www.ai.engineer/talks/CEvIs9y1uog-agent-skills">the original talk</a></span>
 </footer>
 </main>
 
@@ -255,6 +269,7 @@ function drawNet(){
   for(const [x,y] of pts){ctx.fillStyle='rgba(0,217,95,'+(.4+rnd()*.6)+')';ctx.beginPath();ctx.arc(x,y,1.2+rnd()*1.6,0,7);ctx.fill()}
 }
 const roC=new ResizeObserver(drawNet);roC.observe(cv);
+drawOld();drawNeu();drawNet();
 }
 </script>
 </body>
