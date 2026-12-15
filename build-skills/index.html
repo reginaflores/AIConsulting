@@ -46,6 +46,7 @@ h2{font-size:clamp(26px,3.4vw,38px)}
 .panel.new{background:var(--g);color:var(--blk)}
 .panel h3{font-size:20px;margin:8px 0 12px}
 .panel p{margin:12px 0 0;font-size:15px}
+.panel .cap{font:500 12.5px/1.45 "IBM Plex Mono",ui-monospace,monospace;margin-top:10px}
 .fig{position:relative;height:190px}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,40px);align-items:start}
@@ -110,7 +111,8 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;pa
     <div class="panel new">
       <span class="pill">The new way · 2026</span>
       <h3>One agent, many skills</h3>
-      <div class="fig"><svg id="neu" role="img" aria-label="One general agent in the centre, connected to a library of skill folders it opens when needed"></svg></div>
+      <div class="fig"><svg id="neu" role="img" aria-label="One general agent in the centre, connected to a library of skill folders it opens when needed. The invoice folder is black because it is the skill in use"></svg></div>
+      <p class="cap">Black = the skill in use right now. The rest stay closed until needed.</p>
       <p>A general agent such as Claude opens the right folder when a task needs it. Adding a skill means writing a document, not a new system.</p>
     </div>
   </div>
