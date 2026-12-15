@@ -34,6 +34,8 @@ h1,h2,h3{font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-hei
 .brand{font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
 .brand small{display:block;font:400 12.5px "IBM Plex Mono",monospace;text-transform:none;opacity:.75;letter-spacing:0}
 .cover h1{font-size:clamp(36px,6.4vw,72px);margin-top:clamp(36px,6vw,72px)}
+.cover .mono.tag{font-size:clamp(14px,1.5vw,17px);color:#fff;margin-top:clamp(36px,6vw,72px)}
+.cover .tag+h1{margin-top:12px}
 .cover h1 span{color:var(--g)}
 .lede{max-width:640px;font-size:clamp(16px,1.6vw,19px);margin:18px 0 0;color:#e8e8e6}
 .cover .mono{color:#cfcfcc;margin-top:clamp(24px,4vw,40px)}
@@ -87,6 +89,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;pa
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="brand">Regina Flores Mir<small><a href="/" style="color:inherit">reginafloresmir.ai</a></small></div>
+    <div class="mono tag">Files in folders on servers</div>
     <h1>Stop building agents.<br><span>Build skills.</span></h1>
     <p class="lede">For most teams, the most effective way to put AI agents to work in December 2026 is not a new custom agent for every task. It is one capable agent plus a library of skills: plain folders that hold how your best people do the work.</p>
     <div class="mono">Executive brief · Building agents with skills · December 2026</div>
@@ -99,13 +102,13 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;pa
   <h2>The shift</h2>
   <div class="shift">
     <div class="panel">
-      <span class="pill">The old way</span>
+      <span class="pill">The old way · 2023–2025</span>
       <h3>A new agent for every job</h3>
       <div class="fig"><svg id="old" role="img" aria-label="Many separate agents, each with its own code and tools, none sharing knowledge"></svg></div>
       <p>Each one is custom code. Knowledge is trapped inside it, and every change needs an engineer.</p>
     </div>
     <div class="panel new">
-      <span class="pill">The new way</span>
+      <span class="pill">The new way · 2026</span>
       <h3>One agent, many skills</h3>
       <div class="fig"><svg id="neu" role="img" aria-label="One general agent in the centre, connected to a library of skill folders it opens when needed"></svg></div>
       <p>A general agent such as Claude opens the right folder when a task needs it. Adding a skill means writing a document, not a new system.</p>
